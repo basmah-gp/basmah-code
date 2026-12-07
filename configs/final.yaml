@@ -1,0 +1,42 @@
+version: final-v1
+selected: dense-bge
+codename_rule: false
+top_k: 20
+rrf_k: 60
+chunk:
+  sentences: 3
+  overlap: 1
+  max_words: 120
+configs:
+  keyword:
+    retrieval: keyword
+    t_warn: 1.0
+    t_block: 1.0
+  bm25:
+    retrieval: bm25
+    t_warn: 32.59123
+    t_block: 37.036407
+  dense-e5:
+    retrieval: dense
+    model: e5
+    t_warn: 0.877912
+    t_block: 0.886444
+  dense-bge:
+    retrieval: dense
+    model: bge
+    t_warn: 0.706665
+    t_block: 0.804989
+  hybrid-e5:
+    retrieval: hybrid
+    model: e5
+    b95: 52.09652413346092
+    alpha: 0.6
+    t_warn: 0.769536
+    t_block: 0.807056
+  hybrid-bge:
+    retrieval: hybrid
+    model: bge
+    b95: 52.09652413346092
+    alpha: 0.8
+    t_warn: 0.66814
+    t_block: 0.746246

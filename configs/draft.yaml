@@ -1,0 +1,12 @@
+version: draft
+selected: hybrid-bge
+codename_rule: false
+top_k: 20
+rrf_k: 60
+configs:
+  keyword:    {retrieval: keyword, t_warn: 0.5, t_block: 1.0}
+  bm25:       {retrieval: bm25, t_warn: 8.0, t_block: 15.0}
+  dense-e5:   {retrieval: dense, model: e5, t_warn: 0.85, t_block: 0.90}
+  dense-bge:  {retrieval: dense, model: bge, t_warn: 0.60, t_block: 0.70}
+  hybrid-e5:  {retrieval: hybrid, model: e5, alpha: 0.8, b95: 20.0, t_warn: 0.75, t_block: 0.85}
+  hybrid-bge: {retrieval: hybrid, model: bge, alpha: 0.8, b95: 20.0, t_warn: 0.55, t_block: 0.70}
